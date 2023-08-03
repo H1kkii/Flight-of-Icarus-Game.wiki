@@ -5,6 +5,9 @@ O objetivo principal do jogador é guiar sua nave habilmente por um mapa repleto
 A jogabilidade é bem simples, o Jogador utiliza os seguintes botões: 
 
 ← se move para a Esquerda  
+
 → se move para a Direita
+
 🖰 Controla a direção para Cima e Para Baixo
+
 🖰 Apertando o Botão esquerdo Atira Lasers 
